@@ -91,3 +91,24 @@ The project includes multiple visualizations such as:
 ---
 
 ## 📁 Project Structure
+---
+
+## 🔗 Future Improvements
+- Apply Machine Learning models for prediction
+- Perform advanced feature engineering
+- Improve visualizations and dashboards
+
+---
+
+## 🙌 Conclusion
+This project demonstrates how data cleaning and exploratory data analysis (EDA) help in understanding datasets and extracting meaningful insights. It forms a strong foundation for further data science and machine learning tasks.
+
+---
+
+## 📎 Author
+Nehal Jagtap
+
+---
+
+## ⭐ Acknowledgment
+Dataset provided by Kaggle.
